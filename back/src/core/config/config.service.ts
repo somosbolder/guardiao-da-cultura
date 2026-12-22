@@ -23,7 +23,11 @@ const schema = z
     EMAIL_PROVIDER: z.enum(["mock", "nodemailer"]).default("mock"),
     GMAIL_USER: z.string().optional(),
     GMAIL_APP_PASSWORD: z.string().optional(),
-    EMAIL_FROM: z.string().default("42 Rio <noreply@42.rio>"),
+    EMAIL_FROM: z
+      .string()
+      .default(
+        "Guardião da Cultura <guardiaodacultura@institutobolder.com.br>",
+      ),
     POSTHOG_API_KEY: z.string().optional(),
     POSTHOG_HOST: z.string().url().default("https://us.i.posthog.com"),
     LOG_LEVEL: z

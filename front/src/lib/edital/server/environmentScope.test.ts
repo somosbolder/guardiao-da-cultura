@@ -35,24 +35,27 @@ describe("environmentScope", () => {
 
   it("filters by the deployment's own host only when AUTH_URL is set", () => {
     mockEnv.client.env = "staging";
-    mockEnv.server.authUrl = "https://development-guardiaodacultura.42.rio";
+    mockEnv.server.authUrl =
+      "https://development-guardiaodacultura.institutobolder.com.br";
 
     expect(environmentPredicate()).toBe("properties.$host = {host}");
     expect(environmentValues()).toEqual({
-      host: "development-guardiaodacultura.42.rio",
+      host: "development-guardiaodacultura.institutobolder.com.br",
     });
   });
 
   it("does not depend on the environment tag once deployed (old staging events say production)", () => {
     mockEnv.client.env = "production";
-    mockEnv.server.authUrl = "https://guardiaodacultura.42.rio";
+    mockEnv.server.authUrl = "https://guardiaodacultura.institutobolder.com.br";
 
     expect(environmentPredicate()).not.toContain("environment");
-    expect(environmentValues()).toEqual({ host: "guardiaodacultura.42.rio" });
+    expect(environmentValues()).toEqual({
+      host: "guardiaodacultura.institutobolder.com.br",
+    });
   });
 
   it("never string-interpolates the values into the predicate", () => {
-    mockEnv.server.authUrl = "https://guardiaodacultura.42.rio";
+    mockEnv.server.authUrl = "https://guardiaodacultura.institutobolder.com.br";
 
     expect(environmentPredicate()).not.toContain("guardiaodacultura");
   });

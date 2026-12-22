@@ -104,14 +104,20 @@ export default function PrivacyNoticePage() {
           </li>
           <li>
             <span style={dt}>Privacidade e direitos do titular</span> —{" "}
-            <a href="mailto:contato@42.rio" style={{ color: "#d9ad56" }}>
-              contato@42.rio
+            <a
+              href="mailto:contato@institutobolder.com.br"
+              style={{ color: "#d9ad56" }}
+            >
+              contato@institutobolder.com.br
             </a>
           </li>
           <li>
             <span style={dt}>Suporte</span> —{" "}
-            <a href="mailto:ana.carla@42.rio" style={{ color: "#d9ad56" }}>
-              ana.carla@42.rio
+            <a
+              href="mailto:ana.carla@somosbolder.com.br"
+              style={{ color: "#d9ad56" }}
+            >
+              ana.carla@somosbolder.com.br
             </a>
           </li>
           <li>
@@ -352,8 +358,11 @@ export default function PrivacyNoticePage() {
           quando cabível, eliminação, anonimização, bloqueio, portabilidade,
           oposição e revogação do consentimento. O canal para essas solicitações
           é{" "}
-          <a href="mailto:contato@42.rio" style={{ color: "#d9ad56" }}>
-            contato@42.rio
+          <a
+            href="mailto:contato@institutobolder.com.br"
+            style={{ color: "#d9ad56" }}
+          >
+            contato@institutobolder.com.br
           </a>
           .
         </p>
@@ -383,8 +392,11 @@ export default function PrivacyNoticePage() {
           responsáveis legais: essa checagem não é feita pelo sistema. Se você é
           responsável por uma criança que usa o jogo e quer retirar um
           consentimento, escreva para{" "}
-          <a href="mailto:contato@42.rio" style={{ color: "#d9ad56" }}>
-            contato@42.rio
+          <a
+            href="mailto:contato@institutobolder.com.br"
+            style={{ color: "#d9ad56" }}
+          >
+            contato@institutobolder.com.br
           </a>
           .
         </p>

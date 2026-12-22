@@ -18,7 +18,7 @@ Always follow the conventions in CONTRIBUTING.md unless the nearest AGENTS.md ex
 
 ## Repository Scope
 
-This is a **maintainer-led open-source game project**: a 2D browser-based game built with Next.js, NestJS, and Phaser. It started as a squad project; squad development ended on September 28, 2026, and the repository is now maintained by @anacarla-42 with contributions from the community.
+This is a **maintainer-led open-source game project**: a 2D browser-based game built with Next.js, NestJS, and Phaser. It started as a squad project; squad development ended on September 28, 2026, and the repository is now maintained by @anacpp with contributions from the community.
 
 ### Project Status
 

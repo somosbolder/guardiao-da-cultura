@@ -135,7 +135,8 @@ describe("deployed environment (AUTH_URL set)", () => {
   const ORIGINAL_AUTH_URL = process.env.AUTH_URL;
 
   beforeEach(() => {
-    process.env.AUTH_URL = "https://development-guardiaodacultura.42.rio";
+    process.env.AUTH_URL =
+      "https://development-guardiaodacultura.institutobolder.com.br";
     resetServerEnv();
   });
 
@@ -152,7 +153,7 @@ describe("deployed environment (AUTH_URL set)", () => {
     expect(query).toContain("properties.$host = {host}");
     expect(query).not.toContain("properties.environment");
     expect(values).toMatchObject({
-      host: "development-guardiaodacultura.42.rio",
+      host: "development-guardiaodacultura.institutobolder.com.br",
     });
     expect(values).not.toHaveProperty("environment");
   });

@@ -23,7 +23,7 @@ executá-lo, estudá-lo, adaptá-lo e reutilizar o seu conteúdo de forma GRATUI
 
 ## Jogue
 
-Jogue no navegador em **[Guardião da Cultura](https://guardiaodacultura.42.rio/)**.
+Jogue no navegador em **[Guardião da Cultura](https://guardiaodacultura.institutobolder.com.br/)**.
 Funciona em computador com teclado.
 
 ## O que tem no jogo
@@ -68,12 +68,12 @@ você ficar parado por um tempo, o jogo mostra o caminho.
 
 ## Quem fez e por quê
 
-O Guardião da Cultura foi produzido pelo Labs de Games da 42 Rio, com recursos
-da **Lei Rouanet** e apoio do Governo Federal, do Ministério da Cultura, da Galp
+O Guardião da Cultura foi produzido pelo Labs de Games através da
+**Lei Rouanet**, com apoio do Governo Federal, do Ministério da Cultura, da Galp
 e da Bemobi. Todas as pessoas envolvidas estão listadas em
 [`CREDITS.md`](./CREDITS.md), que espelha a tela de créditos do jogo.
 
-**Mantenedora:** [@anacarla-42](https://github.com/anacarla-42) revisa e aceita
+**Mantenedora:** [@anacpp](https://github.com/anacpp) revisa e aceita
 contribuições e é a responsável por receber relatos de segurança.
 
 > ### Vai usar os assets do jogo? Os créditos são obrigatórios.
@@ -102,7 +102,7 @@ opcional: uma versão adaptada precisa manter os créditos.
 ### Painel público
 
 > **Todas as métricas do jogo podem ser acompanhadas em tempo real no
-> [painel público](https://guardiaodacultura.42.rio/public-dashboard).**
+> [painel público](https://guardiaodacultura.institutobolder.com.br/public-dashboard).**
 
 O painel público mostra os números consolidados do Guardião da Cultura:
 alcance, progressão por fase, desempenho e origem dos acessos.
@@ -119,7 +119,7 @@ como foram nos quizzes de cada fase.
 
 **Como se cadastrar**
 
-Acesse a [área institucional](https://guardiaodacultura.42.rio/login). Dá para
+Acesse a [área institucional](https://guardiaodacultura.institutobolder.com.br/login). Dá para
 se cadastrar com e-mail e senha ou com uma conta Google.
 
 ![Tela de login da área institucional, com o botão Entrar com Google e o link Cadastre-se](./docs/images/readme/institution-login.png)
@@ -134,7 +134,7 @@ se cadastrar com e-mail e senha ou com uma conta Google.
    ![Formulário de cadastro de instituição, com campos para nome, e-mail, slug, senha e aceite dos Termos de Uso](./docs/images/readme/institution-signup.png)
 
 3. Confirme o cadastro pelo link enviado ao seu e-mail.
-4. Volte à [área institucional](https://guardiaodacultura.42.rio/login) e
+4. Volte à [área institucional](https://guardiaodacultura.institutobolder.com.br/login) e
    entre com o seu e-mail e senha.
 
 *Com uma conta Google*
@@ -207,5 +207,5 @@ Veja o [`SECURITY.md`](./SECURITY.md).
 [`ASSETS-LICENSE.md`](./ASSETS-LICENSE.md). A maior parte exige atribuição;
 alguns arquivos não são livres para uso comercial. Os nomes e as logos
 institucionais (Governo Federal, Lei Rouanet, Ministério da Cultura, Galp,
-Bemobi, 42 Rio) são marcas e não são licenciados — um fork precisa removê-los.
+Bemobi) são marcas e não são licenciados — um fork precisa removê-los.
 Veja o [`NOTICE`](./NOTICE).

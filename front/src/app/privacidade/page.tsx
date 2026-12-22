@@ -393,12 +393,12 @@ export default function PrivacyNoticePage() {
         <p>
           O código do Guardião da Cultura é público, sob licença MIT, em{" "}
           <a
-            href="https://github.com/Labs-de-Games/guardiao-da-cultura"
+            href="https://github.com/somosbolder/guardiao-da-cultura"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: "#d9ad56" }}
           >
-            github.com/Labs-de-Games/guardiao-da-cultura
+            github.com/somosbolder/guardiao-da-cultura
           </a>
           . Ou seja: tudo o que este aviso descreve pode ser conferido por
           qualquer pessoa, no próprio código — quais eventos são enviados, para

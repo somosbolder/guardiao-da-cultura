@@ -71,8 +71,10 @@ describe("resolveScope", () => {
   });
 
   it("returns a Scope for a well-formed institutionSlug", () => {
-    const scope = resolveScope(makeSession({ institutionSlug: "escola-42" }));
-    expect(scope?.slug).toBe("escola-42");
+    const scope = resolveScope(
+      makeSession({ institutionSlug: "escola-teste" }),
+    );
+    expect(scope?.slug).toBe("escola-teste");
   });
 
   it("accepts a well-formed institutionSlug", () => {

@@ -32,7 +32,7 @@ const brandStyles = `
  * Styles for the Guardião da Cultura-branded templates (registration
  * confirmation, password reset, welcome) — a distinct header/footer/button
  * look from `brandStyles` above, matching the product's own Figma template
- * rather than the generic "42 Rio" one `loginNotification` still uses.
+ * rather than the generic one `loginNotification` still uses.
  * Kept as its own block instead of editing `brandStyles` so that template
  * is untouched.
  */
@@ -67,7 +67,7 @@ function baseTemplate(title: string, body: string): string {
   <table class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
     <tr>
       <td class="header">
-        <span class="logo">42 Rio</span>
+        <span class="logo">Guardião da Cultura</span>
         <h1>${escapeHtml(title)}</h1>
       </td>
     </tr>
@@ -78,7 +78,6 @@ function baseTemplate(title: string, body: string): string {
     </tr>
     <tr>
       <td class="footer">
-        <p>42 Rio - Programa de Formação em Tecnologia</p>
         <p>Se precisar de ajuda, entre em contato com nossa equipe.</p>
       </td>
     </tr>
@@ -231,7 +230,7 @@ export const emailTemplates = {
 
   loginNotification(email: string, frontendUrl: string): EmailTemplate {
     return {
-      subject: "Novo acesso detectado - 42 Rio",
+      subject: "Novo acesso detectado - Guardião da Cultura",
       html: baseTemplate(
         "Novo acesso detectado",
         `<p>Olá, </p>

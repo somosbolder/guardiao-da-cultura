@@ -24,7 +24,7 @@ run it, study it, adapt it and reuse its content.
 
 ## Play it
 
-Play it in your browser at **[Guardião da Cultura](https://guardiaodacultura.42.rio/)**. It works on a computer with a
+Play it in your browser at **[Guardião da Cultura](https://guardiaodacultura.institutobolder.com.br/)**. It works on a computer with a
 keyboard.
 
 ## What's inside
@@ -75,7 +75,7 @@ Ministério da Cultura, Galp and Bemobi. Everyone involved is
 listed in [`CREDITS.md`](./CREDITS.md), which mirrors the credits screen in the
 game.
 
-**Maintainer:** [@anacarla-42](https://github.com/anacarla-42) reviews and merges
+**Maintainer:** [@anacpp](https://github.com/anacpp) reviews and merges
 contributions, and is the responder for security reports.
 
 > ### Using the game's assets? You must keep the credits.
@@ -104,7 +104,7 @@ optional: an adapted version must keep the credits.
 ### Public dashboard
 
 > **All game metrics can be followed in real time on the
-> [public dashboard](https://guardiaodacultura.42.rio/public-dashboard).**
+> [public dashboard](https://guardiaodacultura.institutobolder.com.br/public-dashboard).**
 
 The public dashboard shows Guardião da Cultura's consolidated numbers: reach,
 progression per level, performance and where players come from.
@@ -124,7 +124,7 @@ screen.
 
 **How to sign up**
 
-Go to the [institution area](https://guardiaodacultura.42.rio/login). You can
+Go to the [institution area](https://guardiaodacultura.institutobolder.com.br/login). You can
 sign up with an e-mail and password or with a Google account.
 
 ![Institution area login screen, with the Entrar com Google button and the Cadastre-se link](./docs/images/readme/institution-login.png)
@@ -139,7 +139,7 @@ sign up with an e-mail and password or with a Google account.
    ![Institution sign-up form with fields for name, e-mail, slug, password and Terms of Use acceptance](./docs/images/readme/institution-signup.png)
 
 3. Confirm your account through the link sent to your e-mail.
-4. Go back to the [institution area](https://guardiaodacultura.42.rio/login)
+4. Go back to the [institution area](https://guardiaodacultura.institutobolder.com.br/login)
    and sign in with your e-mail and password.
 
 *With a Google account*

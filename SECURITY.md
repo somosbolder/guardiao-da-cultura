@@ -17,7 +17,7 @@ Relate pelo reporte privado de vulnerabilidades do GitHub:
    fazer com isso.
 
 O relato fica privado entre você e as pessoas mantenedoras até que uma correção
-seja publicada. [@anacarla-42](https://github.com/anacarla-42) é a responsável e
+seja publicada. [@anacpp](https://github.com/anacpp) é a responsável e
 acompanha as notificações dos advisories.
 
 Não há endereço de e-mail de segurança. O advisory privado é o canal.
@@ -94,7 +94,7 @@ Report it through GitHub's private vulnerability reporting:
    with it.
 
 The report stays private between you and the maintainers until a fix is
-published. [@anacarla-42](https://github.com/anacarla-42) is the responder and
+published. [@anacpp](https://github.com/anacpp) is the responder and
 follows the advisory notifications.
 
 There is no security email address. The private advisory is the channel.

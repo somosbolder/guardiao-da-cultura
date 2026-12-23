@@ -6,7 +6,7 @@ Contribuições são bem-vindas — relatos de bugs, correções, conteúdo novo
 fases, traduções, melhorias de acessibilidade.
 
 Este guia é para qualquer pessoa que trabalhe no projeto, faça ela parte do time
-principal ou não. [@anacarla-42](https://github.com/anacarla-42) mantém o
+principal ou não. [@anacpp](https://github.com/anacpp) mantém o
 repositório, revisa e faz o merge dos pull requests.
 
 Para as diretrizes de colaboração com agentes de IA, veja [AGENTS.md](../../AGENTS.md).

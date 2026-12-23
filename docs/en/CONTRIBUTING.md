@@ -6,7 +6,7 @@ Contributions are welcome — bug reports, fixes, new level content, translation
 accessibility improvements.
 
 This guide is for anyone working on the project, whether or not you are on the
-core team. [@anacarla-42](https://github.com/anacarla-42) maintains the
+core team. [@anacpp](https://github.com/anacpp) maintains the
 repository and reviews and merges pull requests.
 
 For AI agent collaboration guidelines, see [AGENTS.md](../../AGENTS.md).

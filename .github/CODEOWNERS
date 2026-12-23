@@ -2,7 +2,7 @@
 # The last matching pattern wins, so broad rules come first.
 
 # Fallback
-*                                       @anacarla-42 @lucasfads
+*                                       @anacpp @lucasfads
 
 # Docs
 /docs/                                  @hebaja @flpdorea @ytower-bot @lucasfads
@@ -20,8 +20,8 @@
 /back/src/modules/                      @alesandroneri @hebaja @flpdorea @lucasfads
 
 # Migrations and entities (ask-first zone): backend owners plus the maintainer
-/back/src/core/database/migrations/     @alesandroneri @flpdorea @anacarla-42 @lucasfads
-/back/src/modules/*/entities/           @alesandroneri @hebaja @flpdorea @anacarla-42 @lucasfads
+/back/src/core/database/migrations/     @alesandroneri @flpdorea @anacpp @lucasfads
+/back/src/modules/*/entities/           @alesandroneri @hebaja @flpdorea @anacpp @lucasfads
 
 # Infra and CI
 /.github/                               @flpdorea @ytower-bot @lucasfads
@@ -31,8 +31,8 @@
 Dockerfile                              @flpdorea @ytower-bot @lucasfads
 
 # Licensing and credits
-/LICENSE                                @anacarla-42 @lucasfads
-/NOTICE                                 @anacarla-42 @lucasfads
-/ASSETS-LICENSE.md                      @anacarla-42 @lucasfads
-/CREDITS.md                             @anacarla-42 @lucasfads
-/SECURITY.md                            @anacarla-42 @lucasfads
+/LICENSE                                @anacpp @lucasfads
+/NOTICE                                 @anacpp @lucasfads
+/ASSETS-LICENSE.md                      @anacpp @lucasfads
+/CREDITS.md                             @anacpp @lucasfads
+/SECURITY.md                            @anacpp @lucasfads

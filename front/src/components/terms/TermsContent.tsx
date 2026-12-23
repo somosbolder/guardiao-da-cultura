@@ -164,12 +164,12 @@ export function TermsContent() {
       <p>
         O código do Guardião da Cultura é público, sob licença MIT, em{" "}
         <a
-          href="https://github.com/Labs-de-Games/guardiao-da-cultura"
+          href="https://github.com/somosbolder/guardiao-da-cultura"
           target="_blank"
           rel="noopener noreferrer"
           style={linkStyle}
         >
-          github.com/Labs-de-Games/guardiao-da-cultura
+          github.com/somosbolder/guardiao-da-cultura
         </a>
         . A licença cobre o código; marcas, identidade visual e conteúdo de
         terceiros seguem as condições indicadas no próprio repositório.

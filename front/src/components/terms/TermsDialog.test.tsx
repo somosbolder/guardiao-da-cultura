@@ -41,11 +41,11 @@ describe("TermsDialog", () => {
     render(<TermsDialog open onClose={jest.fn()} />);
 
     const link = screen.getByRole("link", {
-      name: /github\.com\/Labs-de-Games\/guardiao-da-cultura/,
+      name: /github\.com\/somosbolder\/guardiao-da-cultura/,
     });
     expect(link).toHaveAttribute(
       "href",
-      "https://github.com/Labs-de-Games/guardiao-da-cultura",
+      "https://github.com/somosbolder/guardiao-da-cultura",
     );
     expect(link).toHaveAttribute("target", "_blank");
   });

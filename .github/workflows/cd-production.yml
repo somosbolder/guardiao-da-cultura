@@ -5,16 +5,14 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  FRONT_IMAGE: ghcr.io/labs-de-games/gameplate-front
-  BACK_IMAGE: ghcr.io/labs-de-games/gameplate-back
+  FRONT_IMAGE: ghcr.io/somosbolder/gameplate-front
+  BACK_IMAGE: ghcr.io/somosbolder/gameplate-back
 
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
-    # Never run from a fork. Once the repository is public, a fork would
-    # otherwise carry its own copy of this workflow and could reach the
-    # deployment secrets through it.
-    if: github.repository == 'Labs-de-Games/guardiao-da-cultura'
+    # Only the upstream repository may publish deployment images.
+    if: github.repository == 'somosbolder/guardiao-da-cultura'
     permissions:
       contents: read
       packages: write
@@ -26,7 +24,6 @@ jobs:
       # Production deploys only from master. Without this, "Run workflow" would
       # deploy whatever branch is selected, and it defaults to the default branch.
       # Failing here, instead of skipping the job, makes a wrong run visible.
-      # `deploy` needs this job, so it stops too.
       - name: Require master
         env:
           REF: ${{ github.ref }}
@@ -43,7 +40,7 @@ jobs:
         id: vars
         run: |
           SHORT_SHA=$(git rev-parse --short HEAD)
-          echo "image_tag=${SHORT_SHA}" >> $GITHUB_OUTPUT
+          echo "image_tag=${SHORT_SHA}" >> "$GITHUB_OUTPUT"
 
       - name: Log in to the Container registry
         uses: docker/login-action@v3

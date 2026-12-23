@@ -2,6 +2,15 @@ import "server-only";
 import { serverEnv } from "../../env-server";
 import type { HogQLValues } from "./hogql";
 
+// These names are stored on past events. They do not need to resolve in DNS.
+const legacyHosts = new Map([
+  ["guardiaodacultura.institutobolder.com.br", "guardiaodacultura.42.rio"],
+  [
+    "development-guardiaodacultura.institutobolder.com.br",
+    "development-guardiaodacultura.42.rio",
+  ],
+]);
+
 /**
  * Staging and production share one PostHog project, so every dashboard
  * query must be narrowed to the current deployment's own events.
@@ -15,17 +24,21 @@ import type { HogQLValues } from "./hogql";
  * - Local (no AUTH_URL): `properties.environment`, since the host there is
  *   just localhost.
  *
- * The value is always bound, never string-interpolated.
+ * Bind both names in one query so distinct counts span the migration.
  */
 export function environmentPredicate(): string {
-  return currentHost()
-    ? "properties.$host = {host}"
-    : "properties.environment = {environment}";
+  const host = currentHost();
+  if (!host) return "properties.environment = {environment}";
+  return legacyHosts.has(host)
+    ? "properties.$host IN ({host}, {legacy_host})"
+    : "properties.$host = {host}";
 }
 
 export function environmentValues(): HogQLValues {
   const host = currentHost();
-  return host ? { host } : { environment: serverEnv.client.env };
+  if (!host) return { environment: serverEnv.client.env };
+  const legacy = legacyHosts.get(host);
+  return legacy ? { host, legacy_host: legacy } : { host };
 }
 
 function currentHost(): string | undefined {

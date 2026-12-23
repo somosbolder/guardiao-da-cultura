@@ -344,7 +344,8 @@ describe("deployed environment (AUTH_URL set)", () => {
   const ORIGINAL_AUTH_URL = process.env.AUTH_URL;
 
   beforeEach(() => {
-    process.env.AUTH_URL = "https://development-guardiaodacultura.42.rio";
+    process.env.AUTH_URL =
+      "https://development-guardiaodacultura.institutobolder.com.br";
     resetServerEnv();
   });
 
@@ -358,11 +359,12 @@ describe("deployed environment (AUTH_URL set)", () => {
     ALL_BUILDERS,
   )("%s: scopes by the deployment's host, not the environment tag", (_name, build) => {
     const { query, values } = build(scope, range);
-    expect(query).toContain("properties.$host = {host}");
+    expect(query).toContain("properties.$host IN ({host}, {legacy_host})");
     expect(query).not.toContain("properties.environment");
     expect(values).toMatchObject({
-      host: "development-guardiaodacultura.42.rio",
+      host: "development-guardiaodacultura.institutobolder.com.br",
     });
     expect(values).not.toHaveProperty("environment");
+    expect(values.legacy_host).toBe("development-guardiaodacultura.42.rio");
   });
 });

@@ -10,7 +10,7 @@
 
 Relate pelo reporte privado de vulnerabilidades do GitHub:
 
-1. Vá até a [aba Security](https://github.com/Labs-de-Games/guardiao-da-cultura/security)
+1. Vá até a [aba Security](https://github.com/somosbolder/guardiao-da-cultura/security)
    deste repositório.
 2. Escolha **Report a vulnerability**.
 3. Descreva o que você encontrou, como reproduzir e o que um atacante poderia
@@ -87,7 +87,7 @@ divulgação precisa ser coordenada com as instituições por trás do projeto.
 
 Report it through GitHub's private vulnerability reporting:
 
-1. Go to the [Security tab](https://github.com/Labs-de-Games/guardiao-da-cultura/security)
+1. Go to the [Security tab](https://github.com/somosbolder/guardiao-da-cultura/security)
    of this repository.
 2. Choose **Report a vulnerability**.
 3. Describe what you found, how to reproduce it, and what an attacker could do

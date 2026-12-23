@@ -85,7 +85,7 @@ services:
           memory: 64M
 
   front:
-    image: ghcr.io/labs-de-games/gameplate-front:${IMAGE_TAG:-develop}
+    image: ghcr.io/somosbolder/gameplate-front:${IMAGE_TAG:-develop}
     pull_policy: always
     restart: unless-stopped
     environment:
@@ -137,7 +137,7 @@ services:
           memory: 256M
 
   back:
-    image: ghcr.io/labs-de-games/gameplate-back:${IMAGE_TAG:-develop}
+    image: ghcr.io/somosbolder/gameplate-back:${IMAGE_TAG:-develop}
     pull_policy: always
     restart: unless-stopped
     environment:

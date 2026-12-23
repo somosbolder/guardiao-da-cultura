@@ -275,4 +275,4 @@ The nearest `AGENTS.md` in the directory tree takes precedence for context-speci
 - [README.md](./README.md) - Project overview
 - [CONTRIBUTING.md](./docs/en/CONTRIBUTING.md) - Development workflow and standards
 - [ARCHITECTURE.md](./docs/en/ARCHITECTURE.md) - System architecture and API contracts
-- [GitHub Issues](https://github.com/Labs-de-Games/guardiao-da-cultura/issues) - Issue tracker
+- [GitHub Issues](https://github.com/somosbolder/guardiao-da-cultura/issues) - Issue tracker

@@ -170,7 +170,7 @@ Você precisa de Node.js 24+, Docker e Git. Nada exige chave de API, conta de
 e-mail ou serviço pago.
 
 ```bash
-git clone https://github.com/Labs-de-Games/guardiao-da-cultura.git
+git clone https://github.com/somosbolder/guardiao-da-cultura.git
 cd guardiao-da-cultura
 cp .env.example .env
 make setup

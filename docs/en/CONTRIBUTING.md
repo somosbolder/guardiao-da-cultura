@@ -327,9 +327,8 @@ environment, and production is a manual dispatch from `master`; both run against
 infrastructure that contributors do not have access to. In this repository the
 deployment workflows (`cd-staging.yml` and `cd-production.yml`) are triggered
 only by `push` and `workflow_dispatch`, so a pull request from a fork runs only
-`ci.yml` and `branch-policy.yml`. A guard that stops the deployment workflows
-from running outside this repository is proposed in
-[#816](https://github.com/Labs-de-Games/guardiao-da-cultura/pull/816).
+`ci.yml` and `branch-policy.yml`. Both CD workflows restrict image publication to
+`somosbolder/guardiao-da-cultura` and publish to `ghcr.io/somosbolder`.
 
 ## Git hooks
 

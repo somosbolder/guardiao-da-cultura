@@ -10,7 +10,7 @@ export interface CreditSection {
 }
 
 /**
- * Source: https://github.com/Labs-de-Games/gameplate/issues/618#issuecomment-5285581428
+ * Source: https://github.com/somosbolder/guardiao-da-cultura/issues/618#issuecomment-5285581428
  *
  * This list and `CREDITS.md` at the repository root are the same attribution
  * obligation rendered twice: one for players, one for anyone reusing the

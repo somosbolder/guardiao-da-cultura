@@ -33,13 +33,24 @@ describe("environmentScope", () => {
     expect(environmentValues()).toEqual({ environment: "development" });
   });
 
-  it("filters by the deployment's own host only when AUTH_URL is set", () => {
+  it("keeps unrelated deployments scoped to their exact host", () => {
+    mockEnv.server.authUrl = "https://preview.institutobolder.com.br";
+    expect(environmentPredicate()).toBe("properties.$host = {host}");
+    expect(environmentValues()).toEqual({
+      host: "preview.institutobolder.com.br",
+    });
+  });
+
+  it("includes only the staging host and its history", () => {
     mockEnv.client.env = "staging";
     mockEnv.server.authUrl =
       "https://development-guardiaodacultura.institutobolder.com.br";
 
-    expect(environmentPredicate()).toBe("properties.$host = {host}");
+    expect(environmentPredicate()).toBe(
+      "properties.$host IN ({host}, {legacy_host})",
+    );
     expect(environmentValues()).toEqual({
+      legacy_host: "development-guardiaodacultura.42.rio",
       host: "development-guardiaodacultura.institutobolder.com.br",
     });
   });
@@ -48,8 +59,11 @@ describe("environmentScope", () => {
     mockEnv.client.env = "production";
     mockEnv.server.authUrl = "https://guardiaodacultura.institutobolder.com.br";
 
-    expect(environmentPredicate()).not.toContain("environment");
+    expect(environmentPredicate()).toBe(
+      "properties.$host IN ({host}, {legacy_host})",
+    );
     expect(environmentValues()).toEqual({
+      legacy_host: "guardiaodacultura.42.rio",
       host: "guardiaodacultura.institutobolder.com.br",
     });
   });

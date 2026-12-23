@@ -334,9 +334,8 @@ para um ambiente de staging, e a produção é um dispatch manual a partir da
 acesso. Neste repositório, os workflows de deploy (`cd-staging.yml` e
 `cd-production.yml`) são disparados apenas por `push` e `workflow_dispatch`,
 então um pull request vindo de um fork roda só o `ci.yml` e o
-`branch-policy.yml`. Uma proteção que impede os workflows de deploy de rodarem
-fora deste repositório está proposta no
-[#816](https://github.com/Labs-de-Games/guardiao-da-cultura/pull/816).
+`branch-policy.yml`. Os dois workflows de CD permitem publicar imagens apenas a
+partir de `somosbolder/guardiao-da-cultura`, em `ghcr.io/somosbolder`.
 
 ## Git hooks
 

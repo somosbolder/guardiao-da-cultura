@@ -58,14 +58,14 @@ export function TermsContent() {
         </li>
         <li>
           <strong>Suporte</strong> —{" "}
-          <a href="mailto:ana.carla@somosbolder.com.br" style={linkStyle}>
-            ana.carla@somosbolder.com.br
+          <a href="mailto:ana.carla@42.rio" style={linkStyle}>
+            ana.carla@42.rio
           </a>
         </li>
         <li>
           <strong>Privacidade e direitos do titular</strong> —{" "}
-          <a href="mailto:contato@institutobolder.com.br" style={linkStyle}>
-            contato@institutobolder.com.br
+          <a href="mailto:contato@42.rio" style={linkStyle}>
+            contato@42.rio
           </a>
         </li>
         <li>
@@ -205,8 +205,8 @@ export function TermsContent() {
         <strong>ainda não existem como ação no painel</strong>, e o procedimento
         — inclusive o prazo e o que acontece com o histórico de aceites — ainda
         será definido. Até lá, o pedido deve ser feito por{" "}
-        <a href="mailto:contato@institutobolder.com.br" style={linkStyle}>
-          contato@institutobolder.com.br
+        <a href="mailto:contato@42.rio" style={linkStyle}>
+          contato@42.rio
         </a>
         , que também é o canal para os demais direitos do titular.
       </p>

@@ -68,8 +68,8 @@ você ficar parado por um tempo, o jogo mostra o caminho.
 
 ## Quem fez e por quê
 
-O Guardião da Cultura foi produzido pelo Labs de Games através da
-**Lei Rouanet**, com apoio do Governo Federal, do Ministério da Cultura, da Galp
+O Guardião da Cultura foi produzido pelo Labs de Games da 42 Rio, com recursos
+da **Lei Rouanet** e apoio do Governo Federal, do Ministério da Cultura, da Galp
 e da Bemobi. Todas as pessoas envolvidas estão listadas em
 [`CREDITS.md`](./CREDITS.md), que espelha a tela de créditos do jogo.
 
@@ -207,5 +207,5 @@ Veja o [`SECURITY.md`](./SECURITY.md).
 [`ASSETS-LICENSE.md`](./ASSETS-LICENSE.md). A maior parte exige atribuição;
 alguns arquivos não são livres para uso comercial. Os nomes e as logos
 institucionais (Governo Federal, Lei Rouanet, Ministério da Cultura, Galp,
-Bemobi) são marcas e não são licenciados — um fork precisa removê-los.
+Bemobi, 42 Rio) são marcas e não são licenciados — um fork precisa removê-los.
 Veja o [`NOTICE`](./NOTICE).

@@ -69,8 +69,8 @@ while the game points you in the right direction.
 
 ## Who made it and why
 
-Guardião da Cultura was produced by Labs de Games through the Brazilian
-**Lei Rouanet**, with the support of the Governo Federal, the
+Guardião da Cultura was produced by Labs de Games at 42 Rio, with funding from
+the Brazilian **Lei Rouanet** and the support of the Governo Federal, the
 Ministério da Cultura, Galp and Bemobi. Everyone involved is
 listed in [`CREDITS.md`](./CREDITS.md), which mirrors the credits screen in the
 game.
@@ -210,6 +210,6 @@ Report vulnerabilities privately through GitHub, not in a public issue. See
 **Assets: not MIT.** Everything under `front/public/assets/` is governed by
 [`ASSETS-LICENSE.md`](./ASSETS-LICENSE.md). Most of it requires attribution; a
 few files are not free for commercial use. The institutional names and logos
-(Governo Federal, Lei Rouanet, Ministério da Cultura, Galp, Bemobi) are
+(Governo Federal, Lei Rouanet, Ministério da Cultura, Galp, Bemobi, 42 Rio) are
 trademarks and are not licensed — a fork must remove them. See
 [`NOTICE`](./NOTICE).
